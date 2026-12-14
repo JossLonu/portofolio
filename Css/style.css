@@ -1,0 +1,173 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #F1F5F9;
+    color: #0F172A;
+    line-height: 1.6;
+    
+}
+header{
+    padding: 20px;
+    background-color: #2563EB;
+    color:#FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+nav{
+    display: flex;
+    gap: 15px;
+}
+nav a{
+    color: rgb(241, 241, 241);
+    text-decoration: none;
+    margin-right: 15px;
+}
+h2{
+    margin-left: 15px;
+    margin-top: 25px;
+}
+.apropos{
+    display: grid;
+   grid-template-columns: 300px 1fr 1fr;
+   gap: 20px;
+   align-items: stretch;
+   background: rgb(37, 34, 26);
+   padding: 40px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 10px;
+}
+.apropos img{
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    margin: 20px;
+}
+.apropos p{
+    padding: 40px;
+    margin: 20px;
+    background: #0F172A;
+    border-radius: 5px;
+    color: white;
+    height:210px;
+   transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+.apropos p:hover{
+    transform: translateY(-5px) ;
+    box-shadow: 0 10px 20px rgba(0, 0,0,0.15);
+}
+.competences{
+    padding: 30px;
+    margin: 20px;
+    background: #0F172A;
+    border-radius: 5px;
+    color: white;
+    height:210px;
+    transition: transform 0.3s ease, box-shadox 0.3s ease;
+}
+.competences:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0,0, 0.15);
+}
+.competences ul{
+    list-style: none;
+    padding-left: 0;
+    background: #0F172A;
+    color: white;
+}
+.competences li{
+    margin-bottom: 5px;
+}
+
+.projets {
+   margin: 10px;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(37, 34, 26);
+    gap: 20px;
+    padding: 40px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.projets .card{
+    flex: 1;
+    padding: 20px;
+    background-color: #0F172A;
+    border-radius: 5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: white;
+}
+.projets .card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+footer{
+    padding: 20px;
+    color: white;
+    background-color:  orangered;
+    align-items: center;
+    border: 1px solid #ccc;
+    text-align: center;
+   border: none;
+}
+
+.page{
+    min-height: 100vh;
+    background: white;
+    padding: 30px;
+    box-sizing: border-box;
+   
+}
+.form{
+    width: 100%;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 32px;
+    background-color: wheat;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0, 0, 0.8);
+    box-sizing: border-box;
+    
+}
+.champ{
+    margin-bottom: 16px;
+}
+.champ label{
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #000407;
+}
+.champ input{
+    padding: 10px 12px;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+.champ textarea{
+    padding: 10px 12px;
+    width: 100%;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+button{
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #2563EB;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    color: white;
+    transition: transform 0.3s ease , box-shadow 0.3s ease;
+}
+button:hover{
+    transform: translateY(5px);
+    background-color: #0F172A;
+}

@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+body{
+    background: white;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    line-height: 1.6;
+}
+header{
+    padding: 20px;
+    background: black;
+    color: orangered;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav{
+    display: flex;
+    gap: 15px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+main{
+    padding: 20px;
+}
+section{
+    padding: 40px;
+    background: wheat;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+article{
+    padding: 20px;
+    background: white;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+.projets{
+display: grid;
+grid-template-columns: repeat(3,1fr);
+gap: 16px;
+
+}
+@media (max-width:700px){
+    .projets{
+        grid-template-columns: 1fr;
+    }
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background: grey;
+    padding: 20px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    justify-content: center;
+   border: 1px solid #ddd;
+   border-radius: 6px;
+    background: wheat;
+    padding: 25px;
+    
+}
+input, textarea{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+button{
+    padding: 10px;
+    background: #1e293b;
+    border: none;
+    color: white;
+    border-radius:6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: brown;
+}
